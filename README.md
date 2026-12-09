@@ -1,28 +1,21 @@
-# Hi, I'm Milad Saraf
+### Hi, I'm Milad Saraf 👋
+**Forward Deployed AI Developer · Applied AI · LangGraph & RAG Systems · Software Architecture**
 
-**AI Engineering Lead · Applied AI · LLM Agents · RAG · Software Architecture**
+I design and ship production AI systems that connect LLMs, RAG pipelines, and human-in-the-loop agentic workflows directly to real business operations (CRM, ERP, and internal APIs).
 
-I design and develop AI-powered applications and the software systems behind them—from retrieval and tool-using agents to APIs, data integrations, and deployment workflows.
+As **Founder & Principal AI Developer at [Datanito](https://datanito.com)** (building AI products since 2018; officially registered in Istanbul in 2022), I have delivered **25+ production chatbots and AI agents** and **100+ end-to-end client systems**.
 
-I'm Founder & Lead AI Engineer at [Datanito](https://datanito.com), where my work spans applied AI products, AI workers, CRM/ERP integrations, and intelligent automation.
+### What I build
+- **Applied AI & Agents:** LangGraph, LangChain, RAG knowledge assistants, human-in-the-loop approvals, Python AI workers, hosted & local/open-source LLMs
+- **Backend & Integration:** Python, FastAPI, PHP / Laravel, MySQL, REST APIs, CRM / ERP integrations
+- **Frontend & Mobile:** TypeScript, React, React Native (iOS & Android), Tailwind CSS
+- **Infrastructure & Delivery:** Docker, Linux, CI/CD, captive-portal networking, technical SEO (Search Console, GA4, schema)
 
-## What I work on
+### Selected highlights
+- **Datanito AI Stack:** Built 100% of the core platform and client AI automations (including a workflow that cut manual team work by ~50%)
+- **B2B Industrial Systems:** Website operations and technical SEO for [Doruk Endüstri / PROVAL](https://dorukendustri.com) (exporting to 90+ countries)
+- **Quanta (2024):** Mobile AI assistant (100+ task-focused bots, TTS/STT, vision) entered in Google's Gemini API Developer Competition
+- **[Dino](https://github.com/miladsaraf/Dino) (2018):** Early conversational chatbot built prior to modern LLM APIs
+- **English:** C2 Proficient — [EF SET 87/100](https://cert.efset.org/W3oqZu)
 
-- **Applied AI:** LLM integrations, RAG, AI agents, workflows, model APIs
-- **Engineering:** Python, REST APIs, PHP/Laravel, MySQL, JavaScript
-- **Infrastructure:** Docker, Linux, CI/CD, application integration
-- **Product delivery:** Architecture, prototyping, deployment, and support
-
-## Selected work
-
-- [Projects and engineering case studies](https://miladsaraf.com/projects)
-- [Datanito AI products and services](https://datanito.com)
-- [Dino — historical public repository](https://github.com/datanito/Dino)
-
-I'm particularly interested in reliable agent workflows, retrieval evaluation, tool integrations, and production-oriented AI engineering.
-
-**Explore work:** https://miladsaraf.com/projects
-
-**Professional profile:** https://www.linkedin.com/in/miladsaraf/
-
-**Contact:** https://miladsaraf.com/contact
+Explore work: [miladsaraf.com/projects](https://miladsaraf.com/projects) · [LinkedIn](https://www.linkedin.com/in/miladsaraf/) · `info@miladsaraf.com`
