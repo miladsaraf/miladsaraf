@@ -1,0 +1,86 @@
+name: Update Profile Releases
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh latest releases table in README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, urllib.request
+          from pathlib import Path
+
+          user = "miladsaraf"
+          headers = {"Accept": "application/vnd.github+json", "User-Agent": user}
+          if os.environ.get("GITHUB_TOKEN"):
+              headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+
+          req = urllib.request.Request(
+              f"https://api.github.com/users/{user}/repos?sort=pushed&per_page=20",
+              headers=headers,
+          )
+          repos = json.loads(urllib.request.urlopen(req, timeout=15).read().decode())
+
+          rows = []
+          for r in repos:
+              if r.get("fork") or r.get("name") == user:
+                  continue
+              try:
+                  rel_req = urllib.request.Request(
+                      f"https://api.github.com/repos/{user}/{r['name']}/releases/latest",
+                      headers=headers,
+                  )
+                  rel = json.loads(urllib.request.urlopen(rel_req, timeout=10).read().decode())
+                  tag = rel.get("tag_name", "")
+                  rel_url = rel.get("html_url", "")
+                  repo_url = r.get("html_url", "")
+                  summary = (rel.get("name") or r.get("description") or tag).replace("|", "/").strip()
+                  if len(summary) > 78:
+                      summary = summary[:75] + "..."
+                  published = (rel.get("published_at") or "")[:10]
+                  if tag and rel_url:
+                      rows.append((
+                          published,
+                          f"| [{r['name']}]({repo_url}) | [`{tag}`]({rel_url}) | {published} | {summary} |",
+                      ))
+              except Exception:
+                  continue
+
+          rows.sort(key=lambda x: x[0], reverse=True)
+          header = "| Repository | Version | Date | Summary |\n| :--- | :---: | :---: | :--- |"
+          body = "\n".join(line for _, line in rows[:6]) if rows else "| — | — | — | No published releases yet. |"
+          block = f"{header}\n{body}"
+
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          updated = re.sub(
+              r"(<!-- RELEASES:START -->).*?(<!-- RELEASES:END -->)",
+              rf"\1\n{block}\n\2",
+              text,
+              flags=re.S,
+          )
+          if updated != text:
+              readme.write_text(updated, encoding="utf-8")
+          EOF
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: update latest releases"
+            git push
+          else
+            echo "No changes to README"
+          fi
