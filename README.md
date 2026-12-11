@@ -24,10 +24,8 @@ As **Founder & Principal AI Developer at [Datanito](https://datanito.com)** (bui
 <!-- RELEASES:START -->
 | Repository | Version | Date | Summary |
 | :--- | :---: | :---: | :--- |
-| [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | 2026-12-11 | Broader EU/US national IDs, checksums, and secret detection |
-| [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | 2026-12-11 | RAG grounding gate: citations, numeric checks, URL & injection tripwires |
-| [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | 2026-12-12 | Async tool gates, quorum backend, anchor truncation detection |
-| [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | 2026-12-13 | Hardened scanner, ECDHE/DHE detection, CBOM metadata, min-score gate |
+| [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | 2026-12-11 | v0.5.0 — RAG grounding & injection CI gate |
+| [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | 2026-12-11 | v0.5.0 — broader EU/US coverage, more secret types, hardened CLI |
 <!-- RELEASES:END -->
 
 ### What I Build
