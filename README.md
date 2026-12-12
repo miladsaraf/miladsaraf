@@ -24,6 +24,7 @@ As **Founder & Principal AI Developer at [Datanito](https://datanito.com)** (bui
 <!-- RELEASES:START -->
 | Repository | Version | Date | Summary |
 | :--- | :---: | :---: | :--- |
+| [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | 2026-12-12 | v0.5.0 |
 | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | 2026-12-11 | v0.5.0 — RAG grounding & injection CI gate |
 | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | 2026-12-11 | v0.5.0 — broader EU/US coverage, more secret types, hardened CLI |
 <!-- RELEASES:END -->
