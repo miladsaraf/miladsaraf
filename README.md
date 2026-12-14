@@ -26,6 +26,7 @@ Building AI products since 2018 (Datanito officially registered in Istanbul in 2
 **[LLM Edge Runtime](https://github.com/miladsaraf/llm-edge-runtime)** is a private local AI workstation by Datanito: chat with persistent memory, vision, permission-gated agent file tools, grounded web search, and any OpenAI-compatible provider — local or remote. Zero runtime dependencies on macOS, Linux, and Windows; the bundled 1.5B model runs at ~40 tok/s median (measured 37–44 tok/s, Apple Silicon, 16 GB).
 
 - **Model:** [Datanito-OSS-1 1.5B on Hugging Face](https://huggingface.co/datanito/Datanito-OSS-1-1.5B) — IQ4_XS GGUF + vision projector, Apache-2.0. Larger sizes are planned, not released.
+- **Hugging Face:** [Milad Saraf](https://huggingface.co/miladsaraf) · [Datanito](https://huggingface.co/datanito)
 - **Try it:**
 
 ```bash
