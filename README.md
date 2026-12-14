@@ -4,9 +4,9 @@
 
 ### Milad Saraf
 **Forward-Deployed AI Developer · Founder & Principal AI Developer at [Datanito](https://datanito.com)**
-Based in Istanbul, Türkiye — open to EU remote roles and relocation to Germany · English (C2)
+Based in Istanbul, Türkiye — open to global remote roles and international relocation (EU / Germany) · English (C2)
 
-I design and ship production AI that is **private, grounded, and accountable** — production RAG pipelines, LangGraph agents, and human-in-the-loop guardrails wired directly into real business operations (CRM, ERP, internal APIs) — with GDPR/DSGVO-first data handling and EU AI Act awareness built in.
+I design and ship production AI that is **private, grounded, and accountable** — production RAG pipelines, LangGraph agents, and human-in-the-loop guardrails wired directly into real business operations (CRM, ERP, internal APIs) — with global privacy, security, and compliance standards built in (EU GDPR/AI Act, US & international).
 
 Building AI products since 2018 (Datanito officially registered in Istanbul in 2022): **25+ production chatbots and AI agents** and **100+ end-to-end client systems** delivered.
 
@@ -40,7 +40,7 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 
 | Layer | Repository | Latest | Focus |
 | :--- | :--- | :---: | :--- |
-| 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | DSGVO/GDPR PII & secret redaction before prompts leave your server |
+| 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | EU GDPR, US & global PII/secret redaction before prompts leave your server |
 | 2 · Grounding | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | CI gate for citation, numeric grounding, and prompt-injection checks |
 | 3 · Oversight | [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | Human-in-the-loop sign-off for agent tool calls, hash-chained audit log |
 | Companion | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | Post-quantum cryptography inventory (CBOM) & NIST IR 8547 readiness |
@@ -58,7 +58,7 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 <!-- RELEASES:END -->
 
 ### What I Build
-- **Applied AI & Guardrails:** LangGraph, LangChain, RAG knowledge assistants, human-in-the-loop approvals, deterministic PII/eval gates (DSGVO/GDPR, EU AI Act), hosted & local open-weight LLMs
+- **Applied AI & Guardrails:** LangGraph, LangChain, RAG knowledge assistants, human-in-the-loop approvals, deterministic PII & eval gates (EU, US & global), hosted & local open-weight LLMs
 - **Backend & Integration:** Python, FastAPI, PHP / Laravel, MySQL, REST APIs, CRM / ERP integrations
 - **Frontend & Mobile:** TypeScript, React, React Native (iOS & Android), Tailwind CSS
 - **Infrastructure & Delivery:** Docker, Linux, CI/CD, captive-portal networking, technical SEO (Search Console, GA4, structured schema)
