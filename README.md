@@ -3,9 +3,10 @@
 </p>
 
 ### Milad Saraf
-**Forward-Deployed AI Developer · Founder & Principal AI Developer at [Datanito](https://datanito.com) · Istanbul**
+**Forward-Deployed AI Developer · Founder & Principal AI Developer at [Datanito](https://datanito.com)**
+Based in Istanbul, Türkiye — open to EU remote roles and relocation to Germany · English (C2)
 
-I design and ship production AI that is **private, grounded, and accountable** — local-first RAG pipelines, LangGraph agents, and human-in-the-loop guardrails wired directly into real business operations (CRM, ERP, internal APIs).
+I design and ship production AI that is **private, grounded, and accountable** — local-first RAG pipelines, LangGraph agents, and human-in-the-loop guardrails wired directly into real business operations (CRM, ERP, internal APIs) — with GDPR/DSGVO-first data handling and EU AI Act awareness built in.
 
 Building AI products since 2018 (Datanito officially registered in Istanbul in 2022): **25+ production chatbots and AI agents** and **100+ end-to-end client systems** delivered.
 
@@ -56,7 +57,7 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 <!-- RELEASES:END -->
 
 ### What I Build
-- **Applied AI & Guardrails:** LangGraph, LangChain, RAG knowledge assistants, human-in-the-loop approvals, deterministic PII/eval gates, hosted & local open-weight LLMs
+- **Applied AI & Guardrails:** LangGraph, LangChain, RAG knowledge assistants, human-in-the-loop approvals, deterministic PII/eval gates (DSGVO/GDPR, EU AI Act), hosted & local open-weight LLMs
 - **Backend & Integration:** Python, FastAPI, PHP / Laravel, MySQL, REST APIs, CRM / ERP integrations
 - **Frontend & Mobile:** TypeScript, React, React Native (iOS & Android), Tailwind CSS
 - **Infrastructure & Delivery:** Docker, Linux, CI/CD, captive-portal networking, technical SEO (Search Console, GA4, structured schema)
