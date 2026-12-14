@@ -6,7 +6,7 @@
 **Forward-Deployed AI Developer · Founder & Principal AI Developer at [Datanito](https://datanito.com)**
 Based in Istanbul, Türkiye — open to EU remote roles and relocation to Germany · English (C2)
 
-I design and ship production AI that is **private, grounded, and accountable** — local-first RAG pipelines, LangGraph agents, and human-in-the-loop guardrails wired directly into real business operations (CRM, ERP, internal APIs) — with GDPR/DSGVO-first data handling and EU AI Act awareness built in.
+I design and ship production AI that is **private, grounded, and accountable** — production RAG pipelines, LangGraph agents, and human-in-the-loop guardrails wired directly into real business operations (CRM, ERP, internal APIs) — with GDPR/DSGVO-first data handling and EU AI Act awareness built in.
 
 Building AI products since 2018 (Datanito officially registered in Istanbul in 2022): **25+ production chatbots and AI agents** and **100+ end-to-end client systems** delivered.
 
