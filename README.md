@@ -22,7 +22,7 @@ Building AI products since 2018 (Datanito officially registered in Istanbul in 2
 
 <p align="center"><img src="https://raw.githubusercontent.com/miladsaraf/llm-edge-runtime/main/assets/demo.gif" alt="LLM Edge Runtime demo: local chat, agent file creation, grounded web search and theme switching" width="100%"></p>
 
-**[LLM Edge Runtime](https://github.com/miladsaraf/llm-edge-runtime)** is a private local AI workstation by Datanito: chat with persistent memory, vision, permission-gated agent file tools, grounded web search, and any OpenAI-compatible provider — local or remote. Zero runtime dependencies on macOS, Linux, and Windows; the bundled 1.5B model runs at ~43 tok/s median (measured, Apple Silicon, 16 GB).
+**[LLM Edge Runtime](https://github.com/miladsaraf/llm-edge-runtime)** is a private local AI workstation by Datanito: chat with persistent memory, vision, permission-gated agent file tools, grounded web search, and any OpenAI-compatible provider — local or remote. Zero runtime dependencies on macOS, Linux, and Windows; the bundled 1.5B model runs at ~40 tok/s median (measured 37–44 tok/s, Apple Silicon, 16 GB).
 
 - **Model:** [Datanito-OSS-1 1.5B on Hugging Face](https://huggingface.co/datanito/Datanito-OSS-1-1.5B) — IQ4_XS GGUF + vision projector, Apache-2.0. Larger sizes are planned, not released.
 - **Try it:**
