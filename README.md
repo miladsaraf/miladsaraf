@@ -3,31 +3,56 @@
 </p>
 
 ### Milad Saraf
-**Forward Deployed AI Developer · Applied AI · LangGraph & RAG Systems · Software Architecture**
+**Forward-Deployed AI Developer · Founder & Principal AI Developer at [Datanito](https://datanito.com) · Istanbul**
 
-I design and ship local-first AI guardrails, RAG pipelines, and human-in-the-loop agentic workflows wired directly into real business operations (CRM, ERP, and internal APIs).
+I design and ship production AI that is **private, grounded, and accountable** — local-first RAG pipelines, LangGraph agents, and human-in-the-loop guardrails wired directly into real business operations (CRM, ERP, internal APIs).
 
-As **Founder & Principal AI Developer at [Datanito](https://datanito.com)** (building AI products since 2018; officially registered in Istanbul in 2022), I have delivered **25+ production chatbots and AI agents** and **100+ end-to-end client systems**.
+Building AI products since 2018 (Datanito officially registered in Istanbul in 2022): **25+ production chatbots and AI agents** and **100+ end-to-end client systems** delivered.
 
-### Datanito Open-Source AI Stack
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-3776ab?style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/RAG%20%C2%B7%20LangGraph%20%C2%B7%20LLM%20Agents-111827?style=flat-square" alt="RAG, LangGraph and LLM agents">
+  <img src="https://img.shields.io/badge/Open%20Source-MIT%20%26%20Apache--2.0-green?style=flat-square" alt="MIT and Apache-2.0 open source">
+  <img src="https://img.shields.io/badge/Zero%20runtime%20dependencies-brightgreen?style=flat-square" alt="Zero runtime dependencies">
+</p>
 
-| Layer | Repository | Focus |
-| :--- | :--- | :--- |
-| 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | Zero-dependency, sub-millisecond DSGVO/GDPR PII & secret redaction (`v0.5.0`) |
-| 2 · Grounding | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | Deterministic citation, numeric grounding, and prompt-injection checks |
-| 3 · Oversight | [agent-approval](https://github.com/miladsaraf/agent-approval) | Human-in-the-loop sign-off for high-impact tool calls with tamper-evident logs |
-| Companion | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | Post-quantum cryptography scanner and CBOM exporter |
-| Runtime | [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | RAM-governed local OpenAI-compatible gateway (`Ollama` / `llama.cpp` / `vLLM`) |
-| Preview | [Datanito-OSS-models](https://github.com/miladsaraf/Datanito-OSS-models) | Data pipeline for the planned `Datanito-OSS-1-2B` open-weight model |
+---
+
+### Flagship — LLM Edge Runtime `v1.0.0`
+
+<p align="center"><img src="https://raw.githubusercontent.com/miladsaraf/llm-edge-runtime/main/assets/demo.gif" alt="LLM Edge Runtime demo: local chat, agent file creation, grounded web search and theme switching" width="100%"></p>
+
+**[LLM Edge Runtime](https://github.com/miladsaraf/llm-edge-runtime)** is a private local AI workstation by Datanito: chat with persistent memory, vision, permission-gated agent file tools, grounded web search, and any OpenAI-compatible provider — local or remote. Zero runtime dependencies on macOS, Linux, and Windows; the bundled 1.5B model runs at ~43 tok/s median (measured, Apple Silicon, 16 GB).
+
+- **Model:** [Datanito-OSS-1 1.5B on Hugging Face](https://huggingface.co/datanito/Datanito-OSS-1-1.5B) — IQ4_XS GGUF + vision projector, Apache-2.0. Larger sizes are planned, not released.
+- **Try it:**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/miladsaraf/llm-edge-runtime/main/install.sh | sh
+llm-edge up --backend llamacpp --endpoint http://127.0.0.1:8080 --model datanito-oss-1:1.5b-iq4_xs
+```
+
+### Datanito Open-Source Guardrail Stack
+
+Zero-dependency, CI-tested Python packages that sit around an LLM and keep it safe, grounded, and accountable:
+
+| Layer | Repository | Latest | Focus |
+| :--- | :--- | :---: | :--- |
+| 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | DSGVO/GDPR PII & secret redaction before prompts leave your server |
+| 2 · Grounding | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | CI gate for citation, numeric grounding, and prompt-injection checks |
+| 3 · Oversight | [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | Human-in-the-loop sign-off for agent tool calls, hash-chained audit log |
+| Companion | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | Post-quantum cryptography inventory (CBOM) & NIST IR 8547 readiness |
+| Runtime | [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [`v1.0.0`](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) | Local AI workstation: memory, vision, agent tools, any provider |
 
 ### Latest Releases (Auto-Updated)
 <!-- RELEASES:START -->
 | Repository | Version | Date | Summary |
 | :--- | :---: | :---: | :--- |
-| [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | 2026-12-13 | v0.3.0 |
-| [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | 2026-12-12 | v0.5.0 |
-| [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | 2026-12-11 | v0.5.0 — RAG grounding & injection CI gate |
-| [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | 2026-12-11 | v0.5.0 — broader EU/US coverage, more secret types, hardened CLI |
+| [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [`v1.0.0`](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) | 2026-12-14 | Local AI workstation v1.0.0 — memory, vision, agent tools, grounded search, external providers |
+| [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | 2026-12-13 | Post-quantum crypto inventory (CBOM) & NIST IR 8547 readiness scanner |
+| [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | 2026-12-12 | Human-in-the-loop approval + hash-chained audit log for agent tool calls |
+| [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | 2026-12-11 | CI gate for RAG grounding, numeric hallucination & prompt injection |
+| [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | 2026-12-11 | Zero-dependency GDPR/DSGVO PII & secret redaction for LLM prompts |
 <!-- RELEASES:END -->
 
 ### What I Build
@@ -37,10 +62,11 @@ As **Founder & Principal AI Developer at [Datanito](https://datanito.com)** (bui
 - **Infrastructure & Delivery:** Docker, Linux, CI/CD, captive-portal networking, technical SEO (Search Console, GA4, structured schema)
 
 ### Selected Highlights
-- **Datanito AI Stack:** Built 100% of the core platform and client AI automations, including a narrow approval-gated workflow that cut manual team work by ~50%
+- **Dec 2026:** Shipped [LLM Edge Runtime 1.0.0](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) and the [Datanito-OSS-1 1.5B](https://huggingface.co/datanito/Datanito-OSS-1-1.5B) open-weight model (Hugging Face)
+- **Datanito AI Stack:** Built 100% of the core platform and client AI automations, including an approval-gated workflow that cut manual team work by ~50%
 - **B2B Industrial Systems:** Website operations and technical SEO for [Doruk Endüstri / PROVAL](https://dorukendustri.com) (exporting to 90+ countries)
 - **Quanta (2024):** Mobile AI assistant (100+ task-focused bots, STT/TTS, vision) entered in Google's Gemini API Developer Competition
 - **[Dino](https://github.com/miladsaraf/Dino) (2018):** Early conversational chatbot built prior to modern LLM APIs
 - **English:** C2 Proficient — [EF SET 87/100](https://cert.efset.org/W3oqZu)
 
-[miladsaraf.com/projects](https://miladsaraf.com/projects) · [LinkedIn](https://www.linkedin.com/in/miladsaraf/) · `info@miladsaraf.com`
+[miladsaraf.com/projects](https://miladsaraf.com/projects) · [datanito.com](https://datanito.com) · [LinkedIn](https://www.linkedin.com/in/miladsaraf/) · [X](https://x.com/miladsaraf) · `info@miladsaraf.com`

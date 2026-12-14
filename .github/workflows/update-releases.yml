@@ -32,6 +32,14 @@ jobs:
           )
           repos = json.loads(urllib.request.urlopen(req, timeout=15).read().decode())
 
+          CURATED = {
+              "llm-edge-runtime": "Local AI workstation v1.0.0 — memory, vision, agent tools, grounded search, external providers",
+              "llm-pii-shield": "Zero-dependency GDPR/DSGVO PII & secret redaction for LLM prompts",
+              "rag-eval-gate": "CI gate for RAG grounding, numeric hallucination & prompt injection",
+              "agent-approval": "Human-in-the-loop approval + hash-chained audit log for agent tool calls",
+              "pqc-cbom-scan": "Post-quantum crypto inventory (CBOM) & NIST IR 8547 readiness scanner",
+          }
+
           rows = []
           for r in repos:
               if r.get("fork") or r.get("name") == user:
@@ -45,9 +53,12 @@ jobs:
                   tag = rel.get("tag_name", "")
                   rel_url = rel.get("html_url", "")
                   repo_url = r.get("html_url", "")
-                  summary = (rel.get("name") or r.get("description") or tag).replace("|", "/").strip()
-                  if len(summary) > 78:
-                      summary = summary[:75] + "..."
+                  summary = CURATED.get(r["name"]) or (rel.get("name") or "").strip()
+                  if not summary or summary == tag or len(summary) < 12:
+                      summary = r.get("description") or tag
+                  summary = summary.replace("|", "/").strip()
+                  if len(summary) > 110:
+                      summary = summary[:107] + "..."
                   published = (rel.get("published_at") or "")[:10]
                   if tag and rel_url:
                       rows.append((
