@@ -4,7 +4,7 @@
 
 ### Milad Saraf
 **Forward-Deployed AI Developer · Founder & Principal AI Developer at [Datanito](https://datanito.com)**
-Based in Istanbul, Türkiye — open to global remote roles and international relocation (EU / Germany) · English (C2)
+Open to global remote roles and international relocation (EU / Germany) · English (C2)
 
 I design and ship production AI that is **private, grounded, and accountable** — production RAG pipelines, LangGraph agents, and human-in-the-loop guardrails wired directly into real business operations (CRM, ERP, internal APIs) — with global privacy, security, and compliance standards built in (EU GDPR/AI Act, US & international).
 
@@ -27,6 +27,8 @@ Building AI products since 2018 (Datanito officially registered in Istanbul in 2
 
 - **Model:** [Datanito-OSS-1 1.5B on Hugging Face](https://huggingface.co/datanito/Datanito-OSS-1-1.5B) — IQ4_XS GGUF + vision projector, Apache-2.0. Larger sizes are planned, not released.
 - **Hugging Face:** [Milad Saraf](https://huggingface.co/miladsaraf) · [Datanito](https://huggingface.co/datanito)
+- **Evaluation dataset:** [gdpr-pii-guardrail-eval](https://huggingface.co/datasets/datanito/gdpr-pii-guardrail-eval) — synthetic DE/EN PII guardrail evaluation dataset (80 samples)
+- **Live playground:** [PII Shield Playground](https://huggingface.co/spaces/datanito/pii-shield-playground) — interactive, in-browser PII Shield demo (100% client-side)
 - **Try it:**
 
 ```bash
@@ -46,7 +48,9 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 | Companion | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | Post-quantum cryptography inventory (CBOM) & NIST IR 8547 readiness |
 | Runtime | [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [`v1.0.0`](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) | Local AI workstation: memory, vision, agent tools, any provider |
 
-### Latest Releases (Auto-Updated)
+<details>
+<summary>Latest Releases (Auto-Updated)</summary>
+
 <!-- RELEASES:START -->
 | Repository | Version | Date | Summary |
 | :--- | :---: | :---: | :--- |
@@ -54,14 +58,16 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | 2026-12-13 | Post-quantum crypto inventory (CBOM) & NIST IR 8547 readiness scanner |
 | [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | 2026-12-12 | Human-in-the-loop approval + hash-chained audit log for agent tool calls |
 | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | 2026-12-11 | CI gate for RAG grounding, numeric hallucination & prompt injection |
-| [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | 2026-12-11 | Zero-dependency GDPR/DSGVO PII & secret redaction for LLM prompts |
+| [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | 2026-12-11 | Zero-dependency EU GDPR, US & global PII & secret redaction for LLM prompts |
 <!-- RELEASES:END -->
+
+</details>
 
 ### What I Build
 - **Applied AI & Guardrails:** LangGraph, LangChain, RAG knowledge assistants, human-in-the-loop approvals, deterministic PII & eval gates (EU, US & global), hosted & local open-weight LLMs
 - **Backend & Integration:** Python, FastAPI, PHP / Laravel, MySQL, REST APIs, CRM / ERP integrations
 - **Frontend & Mobile:** TypeScript, React, React Native (iOS & Android), Tailwind CSS
-- **Infrastructure & Delivery:** Docker, Linux, CI/CD, captive-portal networking, technical SEO (Search Console, GA4, structured schema)
+- **Infrastructure & Delivery:** Docker, Linux, GitHub Actions CI/CD, pytest, Security & Observability
 
 ### Selected Highlights
 - **Dec 2026:** Shipped [LLM Edge Runtime 1.0.0](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) and the [Datanito-OSS-1 1.5B](https://huggingface.co/datanito/Datanito-OSS-1-1.5B) open-weight model (Hugging Face)
@@ -71,4 +77,4 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 - **[Dino](https://github.com/miladsaraf/Dino) (2018):** Early conversational chatbot built prior to modern LLM APIs
 - **English:** C2 Proficient — [EF SET 87/100](https://cert.efset.org/W3oqZu)
 
-[miladsaraf.com/projects](https://miladsaraf.com/projects) · [datanito.com](https://datanito.com) · [LinkedIn](https://www.linkedin.com/in/miladsaraf/) · [X](https://x.com/miladsaraf) · `info@miladsaraf.com`
+[miladsaraf.com/projects](https://miladsaraf.com/projects) · [datanito.com](https://datanito.com) · [LinkedIn](https://www.linkedin.com/in/miladsaraf/) · [X](https://x.com/miladsaraf) · [Hugging Face](https://huggingface.co/miladsaraf) · `info@miladsaraf.com`
