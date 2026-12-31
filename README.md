@@ -17,6 +17,12 @@ Building AI products since 2018 (Datanito registered in Istanbul in 2022): **25+
   <img src="https://img.shields.io/badge/Zero%20runtime%20dependencies-brightgreen?style=flat-square" alt="Zero runtime dependencies">
 </p>
 
+### Showreel
+
+https://github.com/user-attachments/assets/973fee96-5bd4-4b8f-a3c1-934528bd2c46
+
+<p align="center"><sub>40 seconds · LLM Edge Runtime → LLM-PII-Shield → RAG-Eval-Gate → Agent-Approval → PQC-CBOM-Scan · <a href="assets/showreel.mp4">MP4 source</a></sub></p>
+
 ---
 
 ### Flagship — LLM Edge Runtime `v1.0.0`
