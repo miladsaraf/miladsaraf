@@ -19,9 +19,20 @@ Building AI products since 2018 (Datanito registered in Istanbul in 2022): **25+
 
 ### Showreel
 
+<p align="center">
+  <a href="assets/showreel.mp4" title="Play the 40-second showreel with sound">
+    <img src="assets/showreel.gif" alt="Showreel preview loop — click to watch the 40-second film with sound" width="100%">
+  </a>
+</p>
+
+<p align="center"><sub>▶ <a href="assets/showreel.mp4"><b>Tap to play the 40-second showreel with sound</b></a> · 40 seconds · LLM Edge Runtime → LLM-PII-Shield → RAG-Eval-Gate → Agent-Approval → PQC-CBOM-Scan</sub></p>
+
+<details>
+<summary>Or play it inline on this page</summary>
+
 https://github.com/user-attachments/assets/973fee96-5bd4-4b8f-a3c1-934528bd2c46
 
-<p align="center"><sub>40 seconds · LLM Edge Runtime → LLM-PII-Shield → RAG-Eval-Gate → Agent-Approval → PQC-CBOM-Scan · <a href="assets/showreel.mp4">MP4 source</a></sub></p>
+</details>
 
 ---
 
