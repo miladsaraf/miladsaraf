@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/profile-banner.webp" alt="Milad Saraf — Applied AI built for production" width="100%" />
+  <img src="https://raw.githubusercontent.com/miladsaraf/miladsaraf/main/assets/profile-banner.webp" alt="Milad Saraf — Applied AI built for production" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/llm-pii-shield/"><img src="https://badge.fury.io/py/llm-pii-shield.svg" alt="PyPI version"></a>
 </p>
 
 ### Milad Saraf
@@ -21,7 +25,7 @@ Building AI products since 2018 (Datanito registered in Istanbul in 2022): **25+
 
 <p align="center">
   <a href="assets/showreel.mp4" title="Play the 40-second showreel with sound">
-    <img src="assets/showreel.gif" alt="Showreel preview loop — click to watch the 40-second film with sound" width="100%">
+    <img src="https://raw.githubusercontent.com/miladsaraf/miladsaraf/main/assets/showreel.gif" alt="Showreel preview loop — click to watch the 40-second film with sound" width="100%">
   </a>
 </p>
 
