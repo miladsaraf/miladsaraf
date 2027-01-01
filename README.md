@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/llm-pii-shield/"><img src="https://badge.fury.io/py/llm-pii-shield.svg" alt="PyPI version"></a>
+  <a href="https://pypi.org/project/llm-pii-shield/"><img src="https://img.shields.io/pypi/v/llm-pii-shield?color=3776ab&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/agent-approval/"><img src="https://img.shields.io/pypi/v/agent-approval?color=3776ab&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/pqc-cbom-scan/"><img src="https://img.shields.io/pypi/v/pqc-cbom-scan?color=3776ab&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/rag-grounding-gate/"><img src="https://img.shields.io/pypi/v/rag-grounding-gate?color=3776ab&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/llm-edge-runtime/"><img src="https://img.shields.io/pypi/v/llm-edge-runtime?color=3776ab&label=pypi" alt="pypi"></a>
 </p>
 
 ### Milad Saraf
