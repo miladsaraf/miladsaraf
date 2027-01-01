@@ -79,6 +79,7 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 <!-- RELEASES:START -->
 | Repository | Version | Date | Summary |
 | :--- | :---: | :---: | :--- |
+| [enterprise-ai-compliance-harness](https://github.com/miladsaraf/enterprise-ai-compliance-harness) | [`v1.1.0`](https://github.com/miladsaraf/enterprise-ai-compliance-harness/releases/tag/v1.1.0) | 2027-01-01 | v1.1.0 — Security hardening, European READMEs, interactive playground, docs site and governance |
 | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.6.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.6.0) | 2026-12-31 | Zero-dependency GDPR/DSGVO PII & secret redaction for LLM prompts |
 | [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [`v1.0.0`](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) | 2026-12-14 | Local AI workstation v1.0.0 — memory, vision, agent tools, grounded search, external providers |
 | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | 2026-12-13 | Post-quantum crypto inventory (CBOM) & NIST IR 8547 readiness scanner |
