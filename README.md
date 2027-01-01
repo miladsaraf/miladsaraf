@@ -8,6 +8,7 @@
   <a href="https://pypi.org/project/pqc-cbom-scan/"><img src="https://img.shields.io/pypi/v/pqc-cbom-scan?color=3776ab&label=pypi" alt="pypi"></a>
   <a href="https://pypi.org/project/rag-grounding-gate/"><img src="https://img.shields.io/pypi/v/rag-grounding-gate?color=3776ab&label=pypi" alt="pypi"></a>
   <a href="https://pypi.org/project/llm-edge-runtime/"><img src="https://img.shields.io/pypi/v/llm-edge-runtime?color=3776ab&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/enterprise-ai-compliance-harness/"><img src="https://img.shields.io/pypi/v/enterprise-ai-compliance-harness?color=3776ab&label=pypi" alt="pypi"></a>
 </p>
 
 ### Milad Saraf
@@ -65,13 +66,14 @@ llm-edge up --backend llamacpp --endpoint http://127.0.0.1:8080 --model datanito
 
 Zero-dependency, CI-tested Python packages that sit around an LLM and keep it safe, grounded, and accountable:
 
-| Layer | Repository | Latest | Focus |
+| Package | PyPI | Latest | Focus |
 | :--- | :--- | :---: | :--- |
-| 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.5.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.5.0) | International PII & secret redaction before prompts leave your server |
-| 2 · Grounding | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | CI gate for citation, numeric grounding, and prompt-injection checks |
-| 3 · Oversight | [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | Human-in-the-loop sign-off for agent tool calls, hash-chained audit log |
-| Companion | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | Post-quantum cryptography inventory (CBOM) & NIST IR 8547 readiness |
-| Runtime | [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [`v1.0.0`](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) | Local AI workstation: memory, vision, agent tools, any provider |
+| 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/llm-pii-shield)](https://pypi.org/project/llm-pii-shield/) | PII & secret redaction before prompts leave your server |
+| 2 · Grounding | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/rag-eval-gate)](https://pypi.org/project/rag-eval-gate/) | CI gate for citation, numeric grounding, and prompt-injection checks |
+| 3 · Oversight | [agent-approval](https://github.com/miladsaraf/agent-approval) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/agent-approval)](https://pypi.org/project/agent-approval/) | Human-in-the-loop sign-off for agent tool calls, hash-chained audit log |
+| 4 · EU AI Act Compliance | [enterprise-ai-compliance-harness](https://github.com/miladsaraf/enterprise-ai-compliance-harness) | [![PyPI v1.1.0](https://img.shields.io/pypi/v/enterprise-ai-compliance-harness)](https://pypi.org/project/enterprise-ai-compliance-harness/) | Runtime enforcement gateway for EU AI Act (Regulation (EU) 2024/1689) and GDPR |
+| Companion | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [![PyPI v0.3.0](https://img.shields.io/pypi/v/pqc-cbom-scan)](https://pypi.org/project/pqc-cbom-scan/) | Post-quantum cryptography inventory (CBOM) & NIST IR 8547 readiness |
+| Runtime | [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [![PyPI v1.0.0](https://img.shields.io/pypi/v/llm-edge-runtime)](https://pypi.org/project/llm-edge-runtime/) | Local AI workstation: memory, vision, agent tools, any provider |
 
 <details>
 <summary>Latest Releases (Auto-Updated)</summary>
@@ -79,12 +81,12 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 <!-- RELEASES:START -->
 | Repository | Version | Date | Summary |
 | :--- | :---: | :---: | :--- |
-| [enterprise-ai-compliance-harness](https://github.com/miladsaraf/enterprise-ai-compliance-harness) | [`v1.1.0`](https://github.com/miladsaraf/enterprise-ai-compliance-harness/releases/tag/v1.1.0) | 2027-01-01 | v1.1.0 — Security hardening, European READMEs, interactive playground, docs site and governance |
-| [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [`v0.6.0`](https://github.com/miladsaraf/llm-pii-shield/releases/tag/v0.6.0) | 2026-12-31 | Zero-dependency GDPR/DSGVO PII & secret redaction for LLM prompts |
-| [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [`v1.0.0`](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) | 2026-12-14 | Local AI workstation v1.0.0 — memory, vision, agent tools, grounded search, external providers |
-| [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [`v0.3.0`](https://github.com/miladsaraf/pqc-cbom-scan/releases/tag/v0.3.0) | 2026-12-13 | Post-quantum crypto inventory (CBOM) & NIST IR 8547 readiness scanner |
-| [agent-approval](https://github.com/miladsaraf/agent-approval) | [`v0.5.0`](https://github.com/miladsaraf/agent-approval/releases/tag/v0.5.0) | 2026-12-12 | Human-in-the-loop approval + hash-chained audit log for agent tool calls |
-| [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [`v0.5.0`](https://github.com/miladsaraf/rag-eval-gate/releases/tag/v0.5.0) | 2026-12-11 | CI gate for RAG grounding, numeric hallucination & prompt injection |
+| [enterprise-ai-compliance-harness](https://github.com/miladsaraf/enterprise-ai-compliance-harness) | [![PyPI v1.1.0](https://img.shields.io/pypi/v/enterprise-ai-compliance-harness)](https://pypi.org/project/enterprise-ai-compliance-harness/) | 2026-12-22 | EU AI Act & GDPR runtime enforcement gateway with OIDC Trusted Publishing |
+| [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [![PyPI v1.0.0](https://img.shields.io/pypi/v/llm-edge-runtime)](https://pypi.org/project/llm-edge-runtime/) | 2026-12-14 | Local AI workstation v1.0.0 — memory, vision, agent tools, grounded search, external providers |
+| [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [![PyPI v0.3.0](https://img.shields.io/pypi/v/pqc-cbom-scan)](https://pypi.org/project/pqc-cbom-scan/) | 2026-12-13 | Post-quantum crypto inventory (CBOM) & NIST IR 8547 readiness scanner |
+| [agent-approval](https://github.com/miladsaraf/agent-approval) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/agent-approval)](https://pypi.org/project/agent-approval/) | 2026-12-12 | Human-in-the-loop approval + hash-chained audit log for agent tool calls |
+| [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/rag-eval-gate)](https://pypi.org/project/rag-eval-gate/) | 2026-12-11 | CI gate for RAG grounding, numeric hallucination & prompt injection |
+| [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/llm-pii-shield)](https://pypi.org/project/llm-pii-shield/) | 2026-12-11 | Zero-dependency GDPR/DSGVO PII & secret redaction for LLM prompts |
 <!-- RELEASES:END -->
 
 </details>
