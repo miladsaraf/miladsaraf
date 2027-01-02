@@ -45,6 +45,22 @@ https://github.com/user-attachments/assets/973fee96-5bd4-4b8f-a3c1-934528bd2c46
 
 ---
 
+### Flagship — Enterprise AI Compliance Harness `v2.0.0`
+
+<p align="center"><img src="https://raw.githubusercontent.com/miladsaraf/enterprise-ai-compliance-harness/main/docs/assets/console-overview-dark.png" alt="Executive Compliance Console dark theme: live scorecard, audit chain and adapter health" width="100%"></p>
+
+**[Enterprise AI Compliance Harness](https://github.com/miladsaraf/enterprise-ai-compliance-harness)** is a self-hosted runtime enforcement and evidence gateway for the EU AI Act (Regulation (EU) 2024/1689) and GDPR. It sits in front of any OpenAI-compatible model endpoint and produces signed, tamper-evident runtime evidence.
+
+- **Live playground:** [Interactive Compliance Demo](https://miladsaraf.github.io/enterprise-ai-compliance-harness/playground/) — zero-server EU AI Act classifier, reversible PII redaction and a tamper-evident SHA-256 audit chain.
+- **Documentation:** [miladsaraf.github.io/enterprise-ai-compliance-harness](https://miladsaraf.github.io/enterprise-ai-compliance-harness/)
+- **New in v2.0.0:** Redis rate limits, signed audit checkpoints, persistent webhook delivery log, sync + async + streaming Python SDK, PostgreSQL 16 and browser-smoke CI, and a five-language console with light and dark themes.
+- **Try it:**
+
+```bash
+pip install enterprise-ai-compliance-harness
+ai-harness demo   # console at http://127.0.0.1:8080/console/
+```
+
 ### Flagship — LLM Edge Runtime `v1.0.0`
 
 <p align="center"><img src="https://raw.githubusercontent.com/miladsaraf/llm-edge-runtime/main/assets/demo.gif" alt="LLM Edge Runtime demo: local chat, agent file creation, grounded web search and theme switching" width="100%"></p>
@@ -71,7 +87,7 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 | 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/llm-pii-shield)](https://pypi.org/project/llm-pii-shield/) | PII & secret redaction before prompts leave your server |
 | 2 · Grounding | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/rag-eval-gate)](https://pypi.org/project/rag-eval-gate/) | CI gate for citation, numeric grounding, and prompt-injection checks |
 | 3 · Oversight | [agent-approval](https://github.com/miladsaraf/agent-approval) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/agent-approval)](https://pypi.org/project/agent-approval/) | Human-in-the-loop sign-off for agent tool calls, hash-chained audit log |
-| 4 · EU AI Act Compliance | [enterprise-ai-compliance-harness](https://github.com/miladsaraf/enterprise-ai-compliance-harness) | [![PyPI v1.1.0](https://img.shields.io/pypi/v/enterprise-ai-compliance-harness)](https://pypi.org/project/enterprise-ai-compliance-harness/) | Runtime enforcement gateway for EU AI Act (Regulation (EU) 2024/1689) and GDPR |
+| 4 · EU AI Act Compliance | [enterprise-ai-compliance-harness](https://github.com/miladsaraf/enterprise-ai-compliance-harness) | [![PyPI v2.0.0](https://img.shields.io/pypi/v/enterprise-ai-compliance-harness)](https://pypi.org/project/enterprise-ai-compliance-harness/) | Runtime enforcement gateway for EU AI Act (Regulation (EU) 2024/1689) and GDPR |
 | Companion | [pqc-cbom-scan](https://github.com/miladsaraf/pqc-cbom-scan) | [![PyPI v0.3.0](https://img.shields.io/pypi/v/pqc-cbom-scan)](https://pypi.org/project/pqc-cbom-scan/) | Post-quantum cryptography inventory (CBOM) & NIST IR 8547 readiness |
 | Runtime | [llm-edge-runtime](https://github.com/miladsaraf/llm-edge-runtime) | [![PyPI v1.0.0](https://img.shields.io/pypi/v/llm-edge-runtime)](https://pypi.org/project/llm-edge-runtime/) | Local AI workstation: memory, vision, agent tools, any provider |
 
@@ -98,6 +114,7 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 - **Infrastructure & Delivery:** Docker, Linux, GitHub Actions CI/CD, pytest, Security & Observability
 
 ### Selected Highlights
+- **Jan 2027:** Released [Enterprise AI Compliance Harness 2.0.0](https://github.com/miladsaraf/enterprise-ai-compliance-harness/releases/tag/v2.0.0) — Redis rate limits, signed audit checkpoints, persistent webhook delivery log, full sync/async/streaming Python SDK, PostgreSQL 16 and browser-smoke CI
 - **Dec 2026:** Shipped [LLM Edge Runtime 1.0.0](https://github.com/miladsaraf/llm-edge-runtime/releases/tag/v1.0.0) and the [Datanito-OSS-1 1.5B](https://huggingface.co/datanito/Datanito-OSS-1-1.5B) open-weight model (Hugging Face)
 - **Datanito AI Stack:** Built 100% of the core platform and client AI automations, including an approval-gated workflow that cut manual team work by ~50%
 - **B2B Industrial Systems:** Website operations and technical SEO for [Doruk Endüstri / PROVAL](https://dorukendustri.com) (exporting to 90+ countries)
