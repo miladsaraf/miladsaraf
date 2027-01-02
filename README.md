@@ -84,7 +84,7 @@ Zero-dependency, CI-tested Python packages that sit around an LLM and keep it sa
 
 | Package | PyPI | Latest | Focus |
 | :--- | :--- | :---: | :--- |
-| 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/llm-pii-shield)](https://pypi.org/project/llm-pii-shield/) | PII & secret redaction before prompts leave your server |
+| 1 · Privacy | [llm-pii-shield](https://github.com/miladsaraf/llm-pii-shield) | [![PyPI v0.6.0](https://img.shields.io/pypi/v/llm-pii-shield)](https://pypi.org/project/llm-pii-shield/) | PII & secret redaction before prompts leave your server |
 | 2 · Grounding | [rag-eval-gate](https://github.com/miladsaraf/rag-eval-gate) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/rag-eval-gate)](https://pypi.org/project/rag-eval-gate/) | CI gate for citation, numeric grounding, and prompt-injection checks |
 | 3 · Oversight | [agent-approval](https://github.com/miladsaraf/agent-approval) | [![PyPI v0.5.0](https://img.shields.io/pypi/v/agent-approval)](https://pypi.org/project/agent-approval/) | Human-in-the-loop sign-off for agent tool calls, hash-chained audit log |
 | 4 · EU AI Act Compliance | [enterprise-ai-compliance-harness](https://github.com/miladsaraf/enterprise-ai-compliance-harness) | [![PyPI v2.0.0](https://img.shields.io/pypi/v/enterprise-ai-compliance-harness)](https://pypi.org/project/enterprise-ai-compliance-harness/) | Runtime enforcement gateway for EU AI Act (Regulation (EU) 2024/1689) and GDPR |
